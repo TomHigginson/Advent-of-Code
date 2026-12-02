@@ -1,6 +1,6 @@
-import astropy
+#import astropy
 import argparse
-import numpy 
+#import numpy 
 
 Colours = {
     "r": "red",

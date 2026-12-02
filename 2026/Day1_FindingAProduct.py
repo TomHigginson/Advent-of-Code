@@ -1,5 +1,5 @@
-import astropy #Every time
-import numpy # ALmost certainly more useful this time
+# import astropy #Every time - commented out as I want to only use standard libraries
+# import numpy # ALmost certainly more useful this time - commented out as I want to only use standard libraries
 import argparse # Realised you need to have data not on github whoops.
 from collections import Counter
 from math import prod

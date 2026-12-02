@@ -1,5 +1,36 @@
 This is where I will submit my advent of code attempts
 
+# 2026: Presents for Christmas
+
+Again this year I am using commandline implimentation. For running the code please do the following:
+
+activate your python environment, e.g.
+```
+conda activate advent-of-code
+```
+
+Make sure these dependencies are installed (to make life hard I do not have a requirements file since I have many redundant requirements installed in this environment):
+*As of currently only standard packages are required*
+
+Then to run simply do:
+
+```
+python [path to script] [path to puzzle input]
+```
+
+Parts 1 and 2 should automatically be given to you in the terminal.
+
+## Day 1: Dusty Shed
+
+Essentially orders the list from most to least likely and finds the 3 most and 3 least likely, then multiplies them for the answer. 
+Technically, since part 1 was only the 3 most common and I did not want to rewrite anything, it finds the 3 most likely first and then orders it so it can find the 3 least likely.
+
+Only sad point of this is that I've commented out astropy and numpy to try and use only standard python libraries.
+
+## Day 2: Travelling Robot
+
+Creates a library for the colours, which I may make into a visulization if I can find the time. Then calculates the distance traveled from the originally instructions and the longest possible path by adjustung the instructions to create the furthest path. I was silly originally as I had set a waypoint of the same colour you're already on to be a distance of 0. This means a quick botch job to fix it. Also it seems you have to start at "r" or "red" which I eventually found out - I either didn't read it properly ot it was not clear. Eitherway could have been quicker. 
+
 # 2025: Decorate the North Pole
 
 ## Day 1: Secret Entrance
