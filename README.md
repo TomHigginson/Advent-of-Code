@@ -31,6 +31,12 @@ Only sad point of this is that I've commented out astropy and numpy to try and u
 
 Creates a library for the colours, which I may make into a visulization if I can find the time. Then calculates the distance traveled from the originally instructions and the longest possible path by adjustung the instructions to create the furthest path. I was silly originally as I had set a waypoint of the same colour you're already on to be a distance of 0. This means a quick botch job to fix it. Also it seems you have to start at "r" or "red" which I eventually found out - I either didn't read it properly ot it was not clear. Eitherway could have been quicker. 
 
+## Day 3: Foggy Forest
+
+Originally making sure each square was only counted once was a bit annoying since any tree could be part of any number of squares so my original idead did not work: Is tree in Square? -> yes -> Add to count. Checked all? -> yes -> divide total by 4. Instead taking each tree and only looking in the positive x then positive y means, by definition all squares are only checked once as there is only one vertex that will have both positive x and positve y.
+
+I wanted to build on my part one for part two without a completely new function but I found that it was easier to do a new function by letting every "tree" see every other "tree" then work out if it forms part of a square.
+
 # 2025: Decorate the North Pole
 
 ## Day 1: Secret Entrance
