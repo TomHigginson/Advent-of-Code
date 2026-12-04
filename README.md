@@ -37,6 +37,12 @@ Originally making sure each square was only counted once was a bit annoying sinc
 
 I wanted to build on my part one for part two without a completely new function but I found that it was easier to do a new function by letting every "tree" see every other "tree" then work out if it forms part of a square.
 
+## Day 4: Perilous Pier
+
+I broke this down into several functions. One that reads the file and calls everything else in, one to find the shortest possible repeating pattern by looking at mapping the same latters to each other; one that handles the unreadable letters; and one to build the fill barcode back up, turns out the last was not useful - I thought it may have been for part 2. 
+
+I found part 2 very nice to just create a new short function to add on to part 1. Because I decided to open the file in a sperate function rather than in main() today, I was able to create a second function that opens it as one single string and then apply the functions I had already made that look at each string 'line' created.
+
 # 2025: Decorate the North Pole
 
 ## Day 1: Secret Entrance
