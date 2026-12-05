@@ -43,6 +43,12 @@ I broke this down into several functions. One that reads the file and calls ever
 
 I found part 2 very nice to just create a new short function to add on to part 1. Because I decided to open the file in a sperate function rather than in main() today, I was able to create a second function that opens it as one single string and then apply the functions I had already made that look at each string 'line' created.
 
+## Day 5: Rhythmic Factory
+
+A case of building up a program from the ground up, essentially. Each button is defined in its own function and I also included a case for negative numbers. Then once the different types of buttons had been defined it was a case of allowing them to be implimented correctly. I used regex to identify the available buttons, identify the numbers and finds the replace A with B button to split it correctly. 
+
+Part 2 was chaning the constraint so I adapted main() to account for this different constraint rather than creating a new function.
+
 # 2025: Decorate the North Pole
 
 ## Day 1: Secret Entrance
