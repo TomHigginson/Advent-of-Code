@@ -49,6 +49,18 @@ A case of building up a program from the ground up, essentially. Each button is 
 
 Part 2 was chaning the constraint so I adapted main() to account for this different constraint rather than creating a new function.
 
+# Day 6
+
+This feels like it could be useful as a set up to have custom lights on a christmas tree (Which Matt Parker has a YouTube video on). Anyway I use a bredth-first search to place a light where a neighbouring node is "completed". Since external nodes count as "complete" we can start at a corner. If the light placement leads to a deadend, it will take a backwards step.
+
+Part 2 implements a rotation based on 3 set light positions, It feels like there are only 4 possibilities so we could brute force it, but that is not in the spirit so we convert to a cooridnate system, apply the fixed lighting positions and return the new 'middle' light.
+
+# Day 7
+
+Finally a good usecase of regex. I used regex to put all the clues into the three possible catagories: "at" location, "offset" from location, or "between" locations. Then every clue can be solved simultaneously to get the positions of the points. Then check the solution for whichever item we want.
+
+This means Part 2 was a simple addition, since we are just looking for the quantum uncertainty instead of the shovel, it was a case of replacing one word.
+
 # 2025: Decorate the North Pole
 
 ## Day 1: Secret Entrance
