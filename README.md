@@ -61,6 +61,12 @@ Finally a good usecase of regex. I used regex to put all the clues into the thre
 
 This means Part 2 was a simple addition, since we are just looking for the quantum uncertainty instead of the shovel, it was a case of replacing one word.
 
+# Day 8
+
+I decided to use classes, it not overly necessary but I have not used them yet. Part 1 was relatively simple, where I did what the instructions said, in a not too fancy way. The only main thing was that I kept the entire password length in the memory. 
+
+Part 2 punishes keeping the full string in the memory. I changed the Password Class to work backwards, the string length is 5 + n(n-1)/2 at the nth step. We want ~n^2 > offset+original (so use isqrt to speed up solving, checks and + 1 if under) to get the step we added the password in. Then it finds which added letter number it was and where it was copied from all the way back to the starting string. It works for every number and the isqrt means it's at most 2 simple calcualtions away from finding the added letter.
+
 # 2025: Decorate the North Pole
 
 ## Day 1: Secret Entrance
