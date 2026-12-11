@@ -65,7 +65,25 @@ This means Part 2 was a simple addition, since we are just looking for the quant
 
 I decided to use classes, it not overly necessary but I have not used them yet. Part 1 was relatively simple, where I did what the instructions said, in a not too fancy way. The only main thing was that I kept the entire password length in the memory. 
 
-Part 2 punishes keeping the full string in the memory. I changed the Password Class to work backwards, the string length is 5 + n(n-1)/2 at the nth step. We want ~n^2 > offset+original (so use isqrt to speed up solving, checks and + 1 if under) to get the step we added the password in. Then it finds which added letter number it was and where it was copied from all the way back to the starting string. It works for every number and the isqrt means it's at most 2 simple calcualtions away from finding the added letter.
+Part 2 punishes keeping the full string in the memory. I changed the Password Class to work backwards, the string length is 5 + n(n-1)/2 at the nth step. I want ~n^2 > offset+original (so use isqrt to speed up solving, checks and + 1 if under) to get the step I added the password in. Then it finds which added letter number it was and where it was copied from all the way back to the starting string. It works for every number and the isqrt means it's at most 2 simple calcualtions away from finding the added letter.
+
+# Day 9
+
+Part 1 was not too bad, because there are set rules and if we cannot intuit the piece from what is already filled in, neighbours limit what can be placed so as with the example I use the neighbouting peieces to see what must be placed, ruling out possible pieces from what is already on the board. When a tile changes, the neightbours are rechecked to see if I can now place a piece.
+
+Part 2 was more challenging, my initial method was slow and memory intensitve as it saved a copy of the board for every guess so to improve memory storage I used bytearrays and made an undo list of values changed, so if I need to go back as I can't complete a loop I don't need to start from the beginning or save every version of the board. 
+
+# Day 10
+
+I found I got stuck on the second region for Part 1, because there were so many robots. I decided to do a BFS search to find the shortest possible path from each robot to each shelter then the Hungarian algorithm to find the optial robot-shelter solutions and a conflict-based search to make sure robots don't crash (I think this was unlikely but decided to include it anyway). 
+
+Part 2 was also a difficult one originally, I ended up using my optimal solution of part 1 to use an A* algorithm for the combined positions, and the BFS best possible to give the heuristic to find the shortest sequence. It's still quite slow so I have enabled a workings flag so the user can see the progress (i.e. the region it is currently on)
+
+# Day 11
+
+Part 1 was literally just reading the instructions directly from the input, so it was not too complicated, working down the list.
+
+Part 2 seriouly turned up the heat, a naieve working backwards to find the possible starting IDs did not work due to huge number of ids to look at. When printing the ids that were getting added I realised there was a lot of contiguous IDs so I used intervals to reduce the holding space whilst still making sure duplicate IDs were not added - I was not sure if this was possible and couldn't be bothered to calculate/check it. 
 
 # 2025: Decorate the North Pole
 
